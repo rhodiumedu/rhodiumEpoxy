@@ -1,6 +1,6 @@
 # epoxy-transport
 
-epoxy-transport is a transport for bare-mux which allows you to use [epoxy-tls](https://github.com/MercuryWorkshop/epoxy-tls) in your bare client.
+epoxy-transport is a transport for rh-bare which allows you to use [epoxy-tls](https://github.com/MercuryWorkshop/epoxy-tls) in your bare client.
 
 ## Usage:
 Here is a basic example of using epoxy-transport. The Wisp proxy server is specified in the `wisp` option. 
